@@ -1,62 +1,75 @@
-<!doctype html>
-<html lang="id">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Floorplan Sound – EKSPEKTASI</title>
-    <style>
-      :root { color-scheme: light; }
-      * { box-sizing: border-box; }
-      body {
-        margin: 0;
-        background: #eef0f3;
-        font-family: Arial, sans-serif;
-        color: #172033;
-      }
-      header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-        min-height: 64px;
-        padding: 12px 20px;
-        background: #172033;
-        color: white;
-      }
-      h1 {
-        margin: 0;
-        font-size: clamp(18px, 3vw, 24px);
-      }
-      a {
-        color: white;
-        text-decoration: none;
-        border: 1px solid #ffffff66;
-        border-radius: 8px;
-        padding: 10px 14px;
-        white-space: nowrap;
-      }
-      main { height: calc(100vh - 64px); }
-      iframe {
-        width: 100%;
-        height: 100%;
-        border: 0;
-      }
-      @media (max-width: 600px) {
-        header { align-items: flex-start; flex-direction: column; }
-        main { height: calc(100vh - 104px); }
-      }
-    </style>
-  </head>
-  <body>
-    <header>
-      <h1>Floorplan Sound – EKSPEKTASI</h1>
-      <a href="assets/floorplan-sound-ekseptasi.pdf" download>Unduh PDF</a>
-    </header>
-    <main>
-      <iframe
-        title="Floorplan Sound – EKSPEKTASI"
-        src="assets/floorplan-sound-ekseptasi.pdf"
-      ></iframe>
-    </main>
-  </body>
-</html>
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Floorplan Sound – EKSPEKTASI</title>
+<meta name="claude:search" content="Floorplan sound 2D untuk film pendek EKSPEKTASI: denah tampak atas per lokasi dengan posisi boom, lavalier, plant mic, ambience, sumber noise, dan catatan per scene. Gaya mirip Shot Designer.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--tx:#1d1d1b;--mu:#6b6a64;--ln:#d9d6cc;--bx:#eceae2;--acc:#0f766e;--red:#c0392b;--amb:#b7791f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--card:#212120;--tx:#eeede8;--mu:#a09f98;--ln:#3a3936;--bx:#2c2b29;--acc:#2dd4bf;--red:#f0776a;--amb:#e0b050}}
+:root[data-theme="dark"]{--bg:#161615;--card:#212120;--tx:#eeede8;--mu:#a09f98;--ln:#3a3936;--bx:#2c2b29;--acc:#2dd4bf;--red:#f0776a;--amb:#e0b050}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding:16px;max-width:980px;margin:auto}
+h1{font-size:20px;margin:0}p.s{color:var(--mu);margin:2px 0 12px;font-size:13px}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px}.tabs button{flex:none;border:1px solid var(--ln);background:var(--card);color:var(--tx);padding:7px 12px;border-radius:8px;font:inherit;cursor:pointer}.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px;margin-bottom:12px}
+.w{overflow-x:auto}svg{width:100%;min-width:560px;height:auto;display:block}
+svg text{fill:var(--tx);font:11px system-ui,sans-serif}svg .m{fill:var(--mu)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--mu)}.leg span{display:flex;align-items:center;gap:5px}
+h2{font-size:15px;margin:0 0 6px}ul{margin:0;padding-left:18px}li{margin:3px 0}.r{color:var(--red)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+</style></head><body>
+<h1>Floorplan Sound – EKSPEKTASI</h1>
+<p class="s">Shooting 18–20 Des 2026 · Damarasha Coffee and Space · Skema tampak atas, bukan skala, mengikuti Floorplan Artistik (lokasi baru). Posisi mic = usulan, cek ulang saat survei lokasi.</p>
+<div class="tabs" id="tabs"></div>
+<div class="card"><div class="w"><svg id="sv" viewBox="0 0 640 400"></svg></div>
+<div class="leg" id="leg"></div></div>
+<div class="g" id="notes"></div>
+<div class="card"><h2>Perangkat & checklist umum</h2><ul>
+<li>Recorder + mixer di titik R tiap denah; boom (1 utama), lav wireless Naya, Niko, Rania, Reza (lav cadangan), 1 plant mic, 1 stereo ambience.</li>
+<li>Rekam <b>room tone 60 detik</b> dan <b>wild track</b> ambience di tiap lokasi sebelum pindah set.</li>
+<li>Slate/clap dan sebut nomor scene-take; sinkronkan timecode dengan kamera A/B/C.</li>
+<li>Dress putih Naya: lav di tali/pinggiran dalam, cek gesekan kain dan bunyi gelang/anting silver.</li>
+</ul></div>
+<script>
+const T={boom:'#0f766e',lav:'#7c3aed',plant:'#b7791f',amb:'#2563eb',rec:'#1d1d1b',noise:'#c0392b'};
+const D=[
+{k:'D1',t:'Denah 1 · Parkiran & Trotoar',s:'Sc 2, 5, 7, 9, 10 · EXT malam',
+ box:[[20,20,600,360,'']],
+ zones:[[20,20,600,50,'JALAN RAYA (lajur kiri)'],[20,70,600,36,'TROTOAR'],[60,130,200,190,'PARKIRAN KIRI'],[380,130,200,190,'PARKIRAN KANAN'],[270,330,100,40,'Pintu masuk kafe']],
+ items:[['noise',320,45,'Lalu lintas'],['noise',150,230,'SUV (mesin)'],['boom',250,95,'Boom Sc5/7'],['lav',200,88,'Lav Naya/Niko'],['plant',150,150,'Plant: pintu SUV'],['amb',320,125,'Ambience stereo'],['boom',430,92,'Boom Sc9'],['lav',470,92,'Lav Niko (K)'],['boom',300,310,'Boom Sc10'],['rec',345,355,'R: recorder'],['noise',520,300,'Lonceng pintu']],
+ notes:[['Sc 5 & 7','Boom di trotoar mengikuti Naya dan Niko; lav Naya, Niko, Reza. Reza bicara dari SUV: pakai lav, atau boom lewat kaca yang turun (cek kontinuitas kaca kemudi vs penumpang).'],['Sc 9','Niko duduk di tepi trotoar dekat jalan raya: boom rendah dari sisi parkiran. Rekam SUV melaju sebagai wild track terpisah.'],['Sc 10','Rania, paper cup x4, spidol, lonceng pintu. Kafe tutup, interior diredupkan: ambience sepi, bunyi kecil harus terdengar bersih.'],['Risiko noise','Lalu lintas jalan raya, mesin SUV menyala saat dialog (minta mesin dimatikan saat take dialog), angin, serangga lampu jalan.']]},
+{k:'D2',t:'Denah 2 · Jalur & Area Makan',s:'Sc 3, 4, 5, 9, 10 · jalur pemain',
+ box:[[20,20,600,360,'']],
+ zones:[[20,40,90,60,'PINTU MASUK'],[130,40,120,60,'Jembatan'],[270,40,100,60,'Joglo depan'],[390,60,220,110,'Area makan (meja + kursi)'],[130,200,160,90,'Area terbuka tengah'],[390,230,220,120,'R. Indoor II'],[30,300,140,60,'Kasir ? / Tangga / KM']],
+ items:[['lav',70,120,'Lav'],['boom',190,125,'Boom jalur'],['noise',190,75,'Langkah jembatan'],['noise',330,90,'Musik/ramai kafe'],['amb',300,230,'Ambience taman'],['rec',360,160,'R: recorder'],['noise',500,300,'Pintu R. Indoor']],
+ notes:[['Jalur pemain','Naya lalu Niko masuk: pintu masuk, jembatan, jalur depan area makan, pintu R. Indoor I. Sc 5, 9, 10 arah sebaliknya.'],['Mic','Boom bergerak ikut pemain; lav sebagai utama bila dialog saat berjalan. Jembatan kayu/papan berpotensi bunyi langkah keras: pakai alas atau foley terpisah.'],['Risiko noise','Figuran pengunjung (Sc 2) dan kasir; minta musik latar kafe dimatikan atau direkam terpisah.']]},
+{k:'D3',t:'Denah 3 · R. Indoor I (Kafe)',s:'Sc 3 (19.17) & Sc 4 (20.55) · INT malam',
+ box:[[20,20,600,360,'']],
+ zones:[[40,40,230,60,'BAR & KASIR'],[300,50,140,60,'Sofa'],[60,150,200,100,'MEJA RESERVASI'],[330,160,150,70,'Meja panjang'],[40,300,110,50,'Pintu samping'],[250,330,140,40,'PINTU UTAMA']],
+ items:[['noise',110,65,'Mesin espresso'],['noise',200,65,'Kasir'],['lav',100,200,'Lav Naya'],['lav',350,100,'Lav Niko'],['lav',200,85,'Lav Rania'],['boom',165,175,'Boom meja'],['plant',165,200,'Plant: meja'],['amb',420,260,'Ambience room'],['rec',500,330,'R: recorder'],['noise',320,345,'Lonceng pintu'],['noise',560,60,'AC / jam dinding']],
+ notes:[['Sc 3','Dialog di meja reservasi: boom di atas meja, lav Naya; plant mic di dekat vas untuk cangkir, piring, lilin. Matikan mesin espresso saat dialog, rekam bunyinya terpisah.'],['Sc 4','Lampu padam, kue + lilin, korek gas, lonceng pintu. Lav Niko, Rania, Naya. Ambience nyaris kosong: room tone wajib. Naya lari keluar, boom mengikuti ke pintu.'],['Risiko noise','Mesin espresso, AC, kulkas bar, jam dinding berdetak (Sc 4 disetel 20.55), kaca jendela memantulkan suara, lonceng pintu bunyi tiap buka.']]},
+{k:'D4',t:'Denah 4 · Lokasi Pendukung',s:'Sc 1 Malioboro · Sc 6 Teras · Sc 8 Mobil Reza',
+ box:[[20,20,600,360,'']],
+ zones:[[20,20,290,170,'Sc 1 · Malioboro (trotoar, delman, kereta)'],[330,20,290,170,'Sc 6 · Teras rumah Naya (siang)'],[20,210,290,170,'Sc 8 · INT. mobil Reza'],[330,210,290,170,'R. Indoor II (cadangan)']],
+ items:[['amb',120,100,'Ambience stereo'],['noise',230,80,'Delman / kereta'],['rec',60,160,'R'],['boom',430,100,'Boom'],['lav',480,100,'Lav Naya/Niko'],['noise',580,60,'Kendaraan lewat'],['lav',100,300,'Lav Naya'],['lav',200,300,'Lav Reza'],['plant',150,260,'Plant: dasbor'],['noise',260,340,'Kaca otomatis']],
+ notes:[['Sc 1','Tanpa dialog (kemungkinan): rekam wild track ambience Malioboro, hentak delman, kereta Stasiun Tugu sebagai bahan sound design.'],['Sc 6','Flashback siang, naskah INT. tapi lazimnya EXT: boom + lav, waspadai burung, angin, kendaraan.'],['Sc 8','Di mobil: lav Naya dan Reza (boom tidak muat); mobil mati, jendela tertutup; rekam bunyi kaca otomatis dan tisu terpisah.']]}
+];
+const ns='http://www.w3.org/2000/svg';let cur=0;
+function el(n,a,p){const e=document.createElementNS(ns,n);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+function draw(){
+ const d=D[cur],sv=document.getElementById('sv');sv.innerHTML='';
+ el('rect',{x:20,y:20,width:600,height:360,rx:6,fill:'none',stroke:'var(--ln)','stroke-width':2},sv);
+ d.zones.forEach(z=>{el('rect',{x:z[0],y:z[1],width:z[2],height:z[3],rx:4,fill:'var(--bx)',stroke:'var(--ln)'},sv);const t=el('text',{x:z[0]+6,y:z[1]+14,class:'m'},sv);t.textContent=z[4]});
+ d.items.forEach(i=>{const c=T[i[0]];
+  if(i[0]=='noise')el('path',{d:`M${i[1]} ${i[2]-9} L${i[1]+9} ${i[2]+7} L${i[1]-9} ${i[2]+7}Z`,fill:c},sv);
+  else if(i[0]=='rec')el('rect',{x:i[1]-8,y:i[2]-8,width:16,height:16,fill:c},sv);
+  else if(i[0]=='lav')el('rect',{x:i[1]-6,y:i[2]-6,width:12,height:12,rx:6,fill:c},sv);
+  else if(i[0]=='plant')el('path',{d:`M${i[1]} ${i[2]-9}L${i[1]+9} ${i[2]}L${i[1]} ${i[2]+9}L${i[1]-9} ${i[2]}Z`,fill:c},sv);
+  else el('circle',{cx:i[1],cy:i[2],r:i[0]=='amb'?10:8,fill:i[0]=='amb'?'none':c,stroke:c,'stroke-width':3},sv);
+  const t=el('text',{x:i[1]+13,y:i[2]+4},sv);t.textContent=i[3]});
+ document.getElementById('notes').innerHTML=`<div class="card" style="grid-column:1/-1"><h2>${d.t}</h2><p class="s" style="margin:0">${d.s}</p></div>`+d.notes.map(n=>`<div class="card"><h2 class="${n[0]=='Risiko noise'?'r':''}">${n[0]}</h2><p style="margin:0">${n[1]}</p></div>`).join('');
+ document.querySelectorAll('#tabs button').forEach((b,j)=>b.classList.toggle('on',j==cur));
+}
+D.forEach((d,j)=>{const b=document.createElement('button');b.textContent=d.k+' · '+d.t.split('·')[1].trim();b.onclick=()=>{cur=j;draw()};document.getElementById('tabs').appendChild(b)});
+document.getElementById('leg').innerHTML=[['boom','● Boom'],['lav','■ Lavalier'],['plant','◆ Plant/PZM'],['amb','○ Ambience stereo'],['rec','■ Recorder'],['noise','▲ Sumber noise']].map(l=>`<span><b style="color:${T[l[0]]}">${l[1].charAt(0)}</b>${l[1].slice(1)}</span>`).join('');
+draw();
+</script></body></html>
