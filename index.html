@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Floorplan Sound – EKSPEKTASI</title>
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #eef0f3;
+        font-family: Arial, sans-serif;
+        color: #172033;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        min-height: 64px;
+        padding: 12px 20px;
+        background: #172033;
+        color: white;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(18px, 3vw, 24px);
+      }
+      a {
+        color: white;
+        text-decoration: none;
+        border: 1px solid #ffffff66;
+        border-radius: 8px;
+        padding: 10px 14px;
+        white-space: nowrap;
+      }
+      main { height: calc(100vh - 64px); }
+      iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+      @media (max-width: 600px) {
+        header { align-items: flex-start; flex-direction: column; }
+        main { height: calc(100vh - 104px); }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Floorplan Sound – EKSPEKTASI</h1>
+      <a href="assets/floorplan-sound-ekseptasi.pdf" download>Unduh PDF</a>
+    </header>
+    <main>
+      <iframe
+        title="Floorplan Sound – EKSPEKTASI"
+        src="assets/floorplan-sound-ekseptasi.pdf"
+      ></iframe>
+    </main>
+  </body>
+</html>
